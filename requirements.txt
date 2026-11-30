@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn
+statsmodels
+arch
+xgboost
+tensorflow
+yfinance
+openpyxl
